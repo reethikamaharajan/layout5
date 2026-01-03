@@ -1,0 +1,289 @@
+.pic2{
+    border-radius: 50%;
+}
+.container-fluid{
+    gap:50px;
+}
+.navbar-nav{
+    gap:50px;
+    margin-left: 40px;
+}
+.con1{
+   display: flex;
+   justify-content: end;
+   align-items: end;
+   margin-left: 100px;
+}
+.atn{
+    margin-left: 600px;
+    width:300px;
+    border: 2px solid green;
+    color: white;
+    background-color: green;
+    border-radius: 10px;
+}
+.nav-item:hover{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    height: 50px;
+}
+.con2{
+    background-color: green;
+    border-radius: 50%;
+    color: white;
+}
+.con3{
+    background-color: green;
+    border-radius: 50%;
+    color: white;
+}
+.con4{
+    color: black;
+}
+.image-container{
+    background-image: url('image/picture3.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    position: relative;
+}
+.image1{
+    margin-left: 40px;
+}
+.image2{
+    margin-top: 50px;
+}
+.but1{
+    margin-left:20px;
+}
+.explore{
+    font-size: 70px;
+}
+.explore1{
+    font-size: 50px;
+}
+.col1{
+    background-color: green;
+    border-radius: 10px;
+}
+.banner{
+    background-image: url('image/banner1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    height: 500px;
+    position: relative;
+}
+.ban{
+    margin-top: 100px;
+}
+.banner1{
+    margin-left: 40px;
+    width:40%;
+}
+.popular1{
+    border: 2px solid rgb(188, 177, 177);
+    margin-left: 150px;
+    border-color: whitesmoke;
+    box-shadow: 5px 5px 5px gray;
+}
+.col2{
+    box-sizing:border-box;
+    border:2px solid rgb(201, 186, 186);
+    margin-left: 20px;
+    border-radius: 50px;
+    box-shadow: 5px 15px 15px gray;
+    border-color: whitesmoke;
+    margin-bottom: 10px;
+}
+.row1{
+    gap:100px;
+}
+.card1{
+     border: 2px solid rgb(188, 177, 177);
+    margin-left: 150px;
+    border-color: whitesmoke;
+    box-shadow: 5px 5px 5px gray;
+    gap:20px;
+}
+.card2{
+    gap:50px;
+}
+.car{
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 10px;
+}
+.card-text{
+    background-color: rgb(153, 218, 197);
+}
+.client-card {
+    width: 380px;        
+    height: 300px;      
+    background-color: green;
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    flex: 0 0 auto;  
+}
+.carousel-item {
+    transition: transform 1.5s ease-in-out;
+}
+.bi{
+    color: yellow;
+}
+.down1 {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+}
+svg.down{
+    background-color: green;
+    border-radius: 50%;
+}
+.faq2 h4:hover + .down1 {
+  max-height: 500px;
+  background-color: green;
+}
+.faq2 h4:hover svg.down {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+.faq3{
+    border:2px solid whitesmoke;
+    border-width: 80%;
+    box-shadow: 5px 15px 15px solid gray;
+}
+li{
+    font-size: 20px;
+}
+.co{
+    font-size: 20px;
+}
+.follow{
+    float: right;
+    margin-right: 30px;
+}
+.terms{
+    margin-left: 190px;
+}
+footer{
+    background-color: rgb(128, 215, 157);
+}
+.stay-container{
+    background-image: url('image/popular1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    background-position: center;
+    position: relative;
+}
+.near1{
+    margin-left: 400px;
+}
+.point{
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 50px;
+    padding:30px;
+    margin: 40px;
+}
+.thanks{
+    background-color: green;
+    color: white;
+}
+.gtn{
+    margin-left: 50px;
+}
+.tra{
+    padding:100px;
+    width:400px;
+    background-color: white;
+    font-size: 30px;
+}
+.bus{
+    padding:100px;
+    width:400px;
+    background-color: white;
+    font-size: 30px;
+}
+.tra svg{
+    fill: orange;
+}
+.bus svg{
+    fill:orange;
+}
+.tra:hover,.bus:hover{
+    background-color: green;
+    color: white;
+}
+.back{
+    padding:30px;
+    width:300px;
+    font-size: 30px;
+    margin: 40px;
+}
+.cont{
+    padding:30px;
+    width:300px;
+    font-size: 30px;
+    margin: 40px;
+}
+.back:hover,.cont:hover{
+    background-color: green;
+    color: white;
+}
+.form-label svg{
+    fill: black;
+}
+.for{
+    padding:50px;
+    width:500px;
+    margin-left: 500px;
+}
+.form-label{
+    font-size: 30px;
+}
+.form-control{
+    border: 2px solid black;
+}
+.back1,.cont1{
+    padding:50px;
+    margin-left: 600px;
+    width:300px;
+}
+.cont1{
+    margin-left: 100px;
+}
+.back1{
+    margin-left: 400px;
+}
+.back1:hover,.cont1:hover{
+    background-color: green;
+    color:white;
+}
+.booking1 svg{
+    color: white;
+    background-color: green;
+    border-radius: 50%;
+}
+.train1{
+    margin-left: 40px;
+}
+.partner{
+    background-color: rgb(166, 221, 166);
+    border-radius: 10px;
+    padding:10px;
+    width:600px;
+    margin-left: 500px;
+}
+.ntn{
+    margin-left: 650px;
+    width:300px;
+    padding:20px;
+}
+.last2{
+    border: 2px solid white;
+    box-shadow: 5px 5px 5px gray;
+}
